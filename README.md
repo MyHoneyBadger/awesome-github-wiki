@@ -43,6 +43,7 @@ Wiki should be detail, up to date and well structured. It should be easy to find
 - [How to Use GitHub as a Wiki: Examples & Templates](https://almanac.io/blog/github-wiki-examples-templates)
 - [GitHub Wiki Action. Keep your dev docs in sync with your code](https://github.com/marketplace/actions/github-wiki-action)
 - [GitHub repository on documenting REST APIs for the GitHub wiki](https://github.com/binkley/wiki-docs)
+- [GitHub Wiki AI Agent: How It Works and Use Cases](https://www.getguru.com/reference/github-wiki-ai-agent)
 
 ## Useful Stack Overflow questions & answers
 - [How can I embed a YouTube video on GitHub Wiki pages?](https://stackoverflow.com/questions/11804820/how-can-i-embed-a-youtube-video-on-github-wiki-pages)
