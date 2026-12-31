@@ -21,5 +21,5 @@ jobs:
     environment: ${{ github.event_name != 'pull_request' && 'github-pages' || '' }}
     steps:
       - uses: actions/checkout@v7
-      - uses: awesome-pages/awwwesome@17c1ef38bd321248fdabd99e9dfe927015e3f6f9 # v0.14.0
+      - uses: awesome-pages/awwwesome@a9ddbbdf62973a63dd2aa7323f69219c49132f54 # v0.28.0
 
